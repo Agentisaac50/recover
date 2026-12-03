@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#082e49">
+
+<title>BovadaEarns | Official Account Assistance</title>
+
+<meta name="description" content="Official BovadaEarns account assistance and recovery information. Visit https://bovadaearns.dpdns.org/">
+
+<link rel="canonical" href="https://bovadaearns.dpdns.org/">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #102b45;
+  line-height: 1.7;
+  background: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  background: white;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand-logo img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.nav-button {
+  background: #009e7d;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(135deg, #082e49, #075477);
+  color: white;
+  text-align: center;
+  padding: 100px 0;
+}
+
+.hero-content {
+  max-width: 780px;
+  margin: auto;
+}
+
+.tag {
+  color: #009e7d;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero .tag {
+  color: #56e0bd;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 6vw, 58px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero p {
+  color: #e0eaf1;
+  margin-bottom: 25px;
+}
+
+.primary-button {
+  display: inline-block;
+  background: #009e7d;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  background: #007f66;
+}
+
+.disclaimer {
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+/* FEATURES */
+
+.features {
+  padding-top: 75px;
+  padding-bottom: 75px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  padding: 28px;
+  border: 1px solid #e4eaf0;
+  border-radius: 12px;
+}
+
+.feature-icon {
+  background: #e0f7f1;
+  color: #008b6d;
+  padding: 8px;
+  width: 45px;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.feature-card h3 {
+  margin: 18px 0 8px;
+}
+
+.feature-card p {
+  color: #68798c;
+  font-size: 14px;
+}
+
+/* RECOVERY */
+
+.recovery {
+  background: #f3f7f9;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.recovery-content {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.recovery h2 {
+  font-size: 33px;
+  margin: 15px 0;
+}
+
+.recovery p {
+  color: #68798c;
+  margin-bottom: 25px;
+}
+
+.recovery-image {
+  max-width: 320px;
+  width: 100%;
+  margin: 30px auto;
+  display: block;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* CONTACT */
+
+.contact-section {
+  padding: 85px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+}
+
+.contact-info h2 {
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+.contact-info p {
+  color: #68798c;
+}
+
+.security-note {
+  background: #fff4dd;
+  padding: 18px;
+  margin-top: 25px;
+  border-left: 4px solid #e4aa37;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.contact-form input:not([type="checkbox"]),
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce3eb;
+  border-radius: 7px;
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #009e7d;
+}
+
+.consent {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: normal !important;
+}
+
+#formMessage {
+  color: #00845f;
+  font-size: 14px;
+}
+
+/* PAYMENT SAFETY */
+
+.payment-section {
+  background: #082e49;
+  color: white;
+  padding: 65px 0;
+  text-align: center;
+}
+
+.payment-section h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.payment-section p {
+  color: #dce8f0;
+  max-width: 750px;
+  margin: 0 auto 20px;
+}
+
+.payment-section a {
+  color: #63e0be;
+}
+
+/* FOOTER */
+
+footer {
+  background: #061d30;
+  color: #d4e0e9;
+  padding: 40px 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer p {
+  margin-top: 10px;
+}
+
+footer a {
+  color: #63e0be;
+}
+
+.footer-logo {
+  height: 40px;
+  width: auto;
+  margin: 0 auto 15px;
+  display: block;
+}
+
+/* MOBILE */
+
+@media(max-width: 750px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero {
+    padding: 75px 0;
+  }
+
+  .recovery h2,
+  .contact-info h2 {
+    font-size: 27px;
+  }
+
+  .brand-logo img {
+    height: 40px;
+  }
+
+  .nav-button {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .recovery-image {
+    max-width: 280px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="/" class="brand-logo">
+        <img src="images/logo.jpg" alt="Bova Earns Logo">
+      </a>
+
+      <a href="#contact" class="nav-button">
+        Get Assistance
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container hero-content">
+
+    <span class="tag">ACCOUNT ASSISTANCE</span>
+
+    <h1>Account Access & Recovery Guidance</h1>
+
+    <p>
+      Find information about account restrictions,
+      identity verification and withdrawal procedures.
+    </p>
+
+    <a href="#contact" class="primary-button">
+      Request Assistance
+    </a>
+
+    <p class="disclaimer">
+      Official BovadaEarns website: <strong>bovadaearns.dpdns.org</strong><br>
+      Independent information service.
+      Affiliated with and endorsed by Bovada,
+      URSB or investment companies.
+    </p>
+
+  </div>
+</section>
+
+<section class="features container">
+
+  <article class="feature-card">
+    <div class="feature-icon">01</div>
+    <h3>Account Guidance</h3>
+    <p>
+      Understand account restrictions and verification
+      requirements.
+    </p>
+  </article>
+
+  <article class="feature-card">
+    <div class="feature-icon">02</div>
+    <h3>Withdrawal Information</h3>
+    <p>
+      Learn about withdrawal requirements directly
+      from your account provider.
+    </p>
+  </article>
+
+  <article class="feature-card">
+    <div class="feature-icon">03</div>
+    <h3>Customer Assistance</h3>
+    <p>
+      Submit questions through our contact form. so that you be able to withdraw funds
+    </p>
+  </article>
+
+</section>
+
+<section class="recovery">
+  <div class="container recovery-content">
+
+    <span class="tag">ACCOUNT RECOVERY</span>
+
+    <h2>Having trouble accessing your account?</h2>
+
+    <p>
+      For account restrictions, contact the relevant
+      provider through its verified official website.
+      Confirm any payment requirements directly.
+    </p>
+
+    <img src="images/account-unfrozen.jpg" alt="Account Unfrozen confirmation example" class="recovery-image">
+
+    <a href="https://wallet.wearemarz.com/pay/unfreeze"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="primary-button">
+      Visit Bovada Official Website
+    </a>
+
+  </div>
+</section>
+
+<section class="contact-section container" id="contact">
+
+  <div class="contact-info">
+
+    <span class="tag">CONTACT US</span>
+
+    <h2>Request Assistance</h2>
+
+    <p>
+      Complete the form to describe your account
+      access or withdrawal question. then you will be able to withdraw funds instantly
+    </p>
+
+    <div class="security-note">
+      Provide Clear details, number, payment card details
+      or account recovery codes with anyone.
+    </div>
+
+  </div>
+
+  <form id="contactForm" class="contact-form">
+
+    <label for="fullname">Full Name</label>
+    <input
+      type="text"
+      id="fullname"
+      maxlength="100"
+      required
+      placeholder="Enter your full name"
+    >
+
+    <label for="phone">Phone Number</label>
+    <input
+      type="tel"
+      id="phone"
+      maxlength="25"
+      required
+      placeholder="+256 700 000 000"
+    >
+
+    <label for="email">Email Address</label>
+    <input
+      type="email"
+      id="email"
+      maxlength="150"
+      required
+      placeholder="Enter your email"
+    >
+
+    <label for="reference">
+      Non-sensitive Account Reference (Optional)
+    </label>
+
+    <input
+      type="text"
+      id="reference"
+      maxlength="60"
+      placeholder="Optional reference"
+    >
+
+    <label for="issue">Describe Your Issue</label>
+
+    <textarea
+      id="issue"
+      rows="5"
+      maxlength="1000"
+      required
+      placeholder="Describe how we can assist..."
+    ></textarea>
+
+    <label class="consent">
+      <input type="checkbox" required>
+      I agree to be contacted about this request.
+    </label>
+
+    <button type="submit" class="primary-button">
+      Submit Request
+    </button>
+
+    <p id="formMessage" role="status"></p>
+
+  </form>
+
+</section>
+
+<section class="payment-section">
+
+  <div class="container">
+
+    <h2>Payment Safety Information</h2>
+
+    <p>
+      Do not send money to intermediaries based solely
+      on promises to unfreeze accounts or release funds.
+      Verify payment requirements directly with the
+      relevant provider.
+    </p>
+
+    <a href="https://wallet.wearemarz.com/pay/unfreeze"
+       target="_blank"
+       rel="noopener noreferrer">
+      Visit Bovada Official Website
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+
+    <img src="images/logo.jpg" alt="Bova Earns" class="footer-logo">
+
+    <p>
+      Official BovadaEarns website:
+      <a href="https://bovadaearns.dpdns.org/">
+        https://bovadaearns.dpdns.org/
+      </a>
+    </p>
+
+    <p>
+      Independent account assistance information.
+      Not affiliated with Bovada or URSB.
+    </p>
+
+    <p>
+      © <span id="year"></span> BovadaEarns.
+      All rights reserved.
+    </p>
+
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  // Copyright year
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+  // Contact form
+  const form = document.getElementById("contactForm");
+  const message = document.getElementById("formMessage");
+
+  form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (!form.reportValidity()) {
+      return;
+    }
+
+    message.textContent =
+      "Your request has been validated in this browser. No account credentials or payment details have been collected. You will now be redirected to Bovada's official website.";
+
+    // This static page does not store or transmit the form contents.
+    // Direct users to the provider's official site, not an unverified payment page.
+    window.location.assign("https://www.bovada.lv/");
+
+  });
+
+});
+</script>
+
+</body>
+</html>
